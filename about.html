@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">  
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="icon" type="image/png" href="Images/favicon.png">
+<title>Zim Edu Rank</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section class="sub-header">
+<nav>
+    <a href="index.html"><img src ="Images/zerlogo-removebg.png"></a>
+    <div class="nav-links" id="navLinks">
+        <i class="fa fa-times" onclick="hideMenu()"></i>
+        <ul>
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="unirank.html">UNI RANKINGS</a></li>
+            <li><a href="contact.html">CONTACT US</a></li>
+            <li><a href="about.html">ABOUT</a></li>
+        </ul>
+    </div>
+    <i class="fa fa-bars" onclick="showMenu()"></i>
+</nav>
+<h1>About Us</h1>
+</section>
+
+<section class="about">
+
+<div class="row">
+    <div class="about-col">
+        <h1>Get Help Choosing your Dream University</h1>
+        <p style="font-weight: 500; font-size: larger;">We help you In getting the <br> 
+            best program fit for your dream</p>
+        <a href="contact.html" class="hero-btn red-btn">GET IN TOUCH</a>
+    </div>
+    <div class="about-col">
+        <img src="Images/ZimEduRank_2025.png">
+    </div>
+</div>
+
+
+</section>
+
+<section class="footer">
+    <h4>About Us</h4>
+    <p>Zim Edu Rank is a Website developed by Tar Technologies <br> 
+        and Designed By STYLE RARE, This website provides students with the information they need after <br>
+        completing their A Level studies to choose a University perfect for them and their dream. <br>
+        DREAM BIG
+    </p>
+    <div class="icons">
+        <i class="fa fa-facebook"></i>
+        <i class="fa fa-twitter"></i>
+        <a href="www.instagram.com/gustaguetta"><i class="fa fa-instagram"></i></a>
+        <i class="fa fa-linkedin"></i>
+    </div>
+    <p>&copy; 2025 Zim Edu Rank. All Rights Reserved. Website By TAR Technologies</p>
+</section>
+
+<script>
+
+var navLinks = document.getElementById("navLinks")
+
+function showMenu(){
+    navLinks.style.right = "0"
+}
+function hideMenu(){
+    navLinks.style.right = "-200px"
+}
+
+</script>
+
+</body>
+</html>
